@@ -1,6 +1,6 @@
-Ubiquity card issuing
+# Ubiquity card issuing
 
-Terms
+# Terms
 
 *   Ubiquity - our company.
 *   DevPool - our freelance marketplace.
@@ -9,9 +9,9 @@ Terms
 
 Partner projects and freelancers can be located in different countries.
 
-Ubiquity products
+# Ubiquity products
 
-Ubiquity DevPool
+## Ubiquity DevPool
 
 Ubiquity is a funded startup building the DevPool - a freelance marketplace.  
 Unique features of the freelance marketplace - it is natively built on top of GitHub and highly automated.
@@ -19,7 +19,7 @@ Unique features of the freelance marketplace - it is natively built on top of Gi
 The target audiences are developers-freelancers and Open Source projects that use GitHub.  
 Both developers-freelancers and Open Source projects can be located in different countries.
 
-Ubiquity cards
+## Ubiquity cards
 
 Ubiquity wants to provide bank cards to freelancers.
 
@@ -29,7 +29,7 @@ The cards should be highly suitable for freelancers: get paid from the DevPool a
 
 This approach should make Ubiquity cards attractive for freelancers and also can be helpful for legal purposes.
 
-Ubiquity Research Ltd
+# Ubiquity Research Ltd
 
 *   [https://ubq.fi/](https://www.google.com/url?q=https://ubq.fi/&sa=D&source=editors&ust=1689100083849788&usg=AOvVaw2ue_uxpHM5QBGjjUFqw0NS)
 *   [https://github.com/ubiquity](https://www.google.com/url?q=https://github.com/ubiquity&sa=D&source=editors&ust=1689100083850163&usg=AOvVaw2jFkxjjcG7fJnmzovomCjE) 
@@ -45,9 +45,9 @@ Ubiquity Research Ltd
 
 *   The registration is performed by [https://otonomos.com](https://www.google.com/url?q=https://otonomos.com&sa=D&source=editors&ust=1689100083850866&usg=AOvVaw32GcKd540ILTjkswizNBjo) 
 
-Requirements
+# Requirements
 
-General requirements for the solution
+## General requirements for the solution
 
 The complete solution for payment freelancers that include branded Ubiquity cards.
 
@@ -69,7 +69,7 @@ The solution should include
 *   Banks
 *   Card issuers
 
-Requirements for cards
+## Requirements for cards
 
 *   White-label solution
 
@@ -109,32 +109,32 @@ Requirements for cards
 
 *   Reasonable, medium level on the market
 
-Requirements for the cost and effort
+## Requirements for the cost and effort
 
 *   The cost of the solution before the launch of the cards is not higher than several tens of thousands of USD.
 *   Minimal risk of problems with regulation.
 *   It is desirable to start issuing cards for freelancers in the Summer of 2023.
 
-Payment process
+# Payment process
 
 As Ubiquity is a startup, it is researching different business models.
 
 The exact money flows are not defined yet, these are drafts:
 
-Payment option 1
+## Payment option 1
 
 *   Partner project transfers fiat money to Ubiquity and creates freelance tasks.
 *   Once a freelance task is done, the freelancer provides his/her payment details (desired fiat currency, card number/IBAN/SWIFT code, valid name, personal identifier, etc).
 *   Ubiquity pays the freelancer in fiat money by the provided payment details.
 
-Payment option 2
+## Payment option 2
 
 *   The company that issues Ubiquity cards is registered in country A (Singapore).
 *   The freelancer that gets the Ubiquity card is a resident of country B (ie South Korea, France, Nigeria, etc).
 *   The payment to the Ubiquity card is performed from the company registered in country C (Singapore, British Virgin Islands).
 *   The freelancer spends money via Ubiquity cards in his home country and abroad D (ie Thailand, Turkey, etc).
 
-Payment destinations
+## Payment destinations
 
 *   At the moment, there is no correct information on the list of payment destinations.
 *   The vision at the moment - all countries where freelancers are located, excluding all high-risk (FATF black and gray lists, offshore jurisdictions, Russia and Belarus).
