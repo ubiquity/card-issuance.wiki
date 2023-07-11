@@ -2,10 +2,10 @@
 
 ## Terms
 
-*   Ubiquity - our company.
-*   DevPool - our freelance marketplace.
-*   Partner project - a project that creates tasks in the Ubiquity freelance marketplace.
-*   Freelancer - an individual who solves tasks in the Ubiquity freelance marketplace.
+*   **Ubiquity** - our company.
+*   **DevPool** - our freelance marketplace.
+*   **Partner project** - a project that creates tasks in the Ubiquity freelance marketplace.
+*   **Freelancer** - an individual who solves tasks in the Ubiquity freelance marketplace.
 
 Partner projects and freelancers can be located in different countries.
 
